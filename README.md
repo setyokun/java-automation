@@ -56,7 +56,7 @@ Validate critical user journeys from an end-user perspective.
 - Logout
 
 📌 Web automation focuses on **happy path and core user flows**, not exhaustive UI testing.
-
+using this web: https://www.saucedemo.com/ for this project
 ---
 
 ### 3️⃣ Mobile Automation
@@ -76,7 +76,7 @@ Validate critical functionality on the mobile application.
 - Logout
 
 📌 Mobile automation is intentionally scoped to **critical paths**, following real-world testing strategy.
-
+will use sample android apps from https://github.com/saucelabs/sample-app-mobile/releases here
 ---
 
 ## 🔗 Integrated End-to-End Scenario
