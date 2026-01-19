@@ -19,6 +19,7 @@ This project covers **three testing layers**, all targeting the same business do
 ### 1️⃣ API Automation
 **Objective:**  
 Validate backend business logic, data integrity, and error handling.
+will use this API: https://jsonplaceholder.typicode.com/ for this project 
 
 **Tools & Tech:**
 - Java
